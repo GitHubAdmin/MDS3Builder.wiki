@@ -6,6 +6,14 @@
 
 ## Notable Changes
 ### Section A
+* A1000a-f (ethinicity) replaced with new A1005a-e,x-y
+* A1010a-n, x-z: new fields for race. 
+### Section G
+* Removed ALL of section G (this included ADL fields/ability to function)
+### Section O
+* Removed O0100a1 & 2 - O0100m1 & 2, replaced with new O0110 fields - (treatments)
+### Section B/C/D/E/H/I/J/K/L/M/N/P/Q/X
+* All had some newly added/removed fields; nothing quite as substantial as the above sections. 
 
 
 ## Attachments
