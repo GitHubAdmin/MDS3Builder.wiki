@@ -2,9 +2,10 @@
 * CMS Has released a new version of MDS, which will take effect October 1, 2023. 
 * `master` branch has been tagged with old version, 1.17.11
 * `staging` branch contains the updates for the new version, 1.18.11
-* As of 5/19/23, `staging` branch has not yet been tagged. Mapping and QP updates will be ongoing.
+* As of 5/19/23, `staging` branch has not yet been tagged. Mapping and QP updates will be ongoing. Tagging when complete.
 
 ## Notable Changes
+### Section A
 
 
 ## Attachments
